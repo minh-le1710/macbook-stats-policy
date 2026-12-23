@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support & FAQ — MacBook Stats Overlay</title>
-  <meta name="description" content="Official Support and Frequently Asked Questions for MacBook Stats Overlay. Learn shortcuts (⌘L, ⌘O), theme configuration, and Apple Silicon telemetry.">
+  <title>Support & FAQ — StatHover</title>
+  <meta name="description" content="Help for StatHover: move the overlay, change styles and themes, restore StatHover Pro, and contact support.">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
@@ -16,8 +16,8 @@
   <header class="navbar">
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <img src="assets/icon.png" alt="MacBook Stats Overlay Icon" class="brand-icon">
-        <span>MacBook Stats Overlay</span>
+        <img src="assets/icon.png" alt="StatHover Icon" class="brand-icon">
+        <span>StatHover</span>
       </a>
       <nav>
         <ul class="nav-links">
@@ -48,32 +48,33 @@
   <main class="main-content">
     <div class="hero" style="padding-bottom: 24px;">
       <div class="hero-pill">
-        <span>Help & Documentation</span>
+        <span>Help</span>
       </div>
       <h1 class="hero-title">Support & FAQ</h1>
       <p class="hero-subtitle">
-        Everything you need to know about configuring, customizing, and getting the most out of MacBook Stats Overlay.
+        How to set up StatHover, and how to reach us.
       </p>
     </div>
 
     <!-- Quick Shortcuts Card -->
     <section class="card" style="margin-bottom: 32px;">
-      <h3 class="card-title">⌨️ Essential Keyboard Shortcuts</h3>
+      <h3 class="card-title">Keyboard shortcuts</h3>
+      <p class="card-desc">These work while StatHover is the app in front, for example with its Settings window open.</p>
       <div class="grid-3" style="margin-top: 16px;">
         <div style="background: var(--bg-secondary); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
           <div style="font-size: 1.2rem; font-weight: 700; color: var(--accent-blue); margin-bottom: 4px;">⌘ + L</div>
-          <div style="font-weight: 600; color: var(--text-primary); margin-bottom: 2px;">Lock / Unlock HUD</div>
-          <div style="font-size: 0.85rem; color: var(--text-secondary);">Toggle between click-through gaming mode and dragging mode.</div>
+          <div style="font-weight: 600; color: var(--text-primary); margin-bottom: 2px;">Lock or move the overlay</div>
+          <div style="font-size: 0.85rem; color: var(--text-secondary);">Switch between clicking through the overlay and dragging it.</div>
         </div>
         <div style="background: var(--bg-secondary); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
           <div style="font-size: 1.2rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px;">⌘ + O</div>
-          <div style="font-weight: 600; color: var(--text-primary); margin-bottom: 2px;">Toggle Visibility</div>
-          <div style="font-size: 0.85rem; color: var(--text-secondary);">Show or hide the floating HUD overlay instantly.</div>
+          <div style="font-weight: 600; color: var(--text-primary); margin-bottom: 2px;">Show or hide</div>
+          <div style="font-size: 0.85rem; color: var(--text-secondary);">Show or hide the overlay.</div>
         </div>
         <div style="background: var(--bg-secondary); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
           <div style="font-size: 1.2rem; font-weight: 700; color: var(--accent-purple); margin-bottom: 4px;">⌘ + ,</div>
           <div style="font-weight: 600; color: var(--text-primary); margin-bottom: 2px;">Open Settings</div>
-          <div style="font-size: 0.85rem; color: var(--text-secondary);">Configure HUD styles, themes, menu bar modes, and polling rates.</div>
+          <div style="font-size: 0.85rem; color: var(--text-secondary);">Overlay, readings, themes, menu bar and general options.</div>
         </div>
       </div>
     </section>
@@ -82,121 +83,101 @@
     <section class="prose-section">
       <h2>Frequently Asked Questions</h2>
 
-      <!-- Question 1 -->
       <details class="faq-item" open>
         <summary class="faq-question">
-          <span>How do I move and reposition the HUD overlay?</span>
+          <span>How do I move the overlay?</span>
           <span class="faq-icon">▼</span>
         </summary>
         <div class="faq-answer">
-          <p>
-            By default, the HUD overlay is <strong>locked</strong> so that your mouse clicks pass completely through to whatever game, code editor, or app is running underneath.
-          </p>
+          <p>The overlay starts in the top left corner and lets your clicks through to the app below.</p>
           <ol style="margin-left: 20px; margin-top: 8px;">
-            <li>Press <span class="code-inline">⌘L</span> or click the Menu Bar icon and select <strong>"Unlock Position (⌘L)"</strong>.</li>
-            <li>A subtle dashed border and drag handle will appear around the HUD.</li>
-            <li>Click and drag the overlay to your preferred position anywhere on your screen (or secondary monitors).</li>
-            <li>Press <span class="code-inline">⌘L</span> again to lock it in place.</li>
+            <li>Open <strong>Settings &gt; Overlay</strong>. To use a corner, pick it there.</li>
+            <li>To put it anywhere else, turn off <strong>Click through to the app below</strong>.</li>
+            <li>Drag the overlay to where you want it, then press <strong>Lock here</strong>.</li>
           </ol>
         </div>
       </details>
 
-      <!-- Question 2 -->
       <details class="faq-item">
         <summary class="faq-question">
-          <span>How do I change themes and HUD styles?</span>
+          <span>How do I open the panel and the menu?</span>
           <span class="faq-icon">▼</span>
         </summary>
         <div class="faq-answer">
-          <p>
-            Open <strong>Settings (⌘,)</strong> by clicking the speedometer icon in your macOS Menu Bar:
-          </p>
-          <ul>
-            <li><strong>Display Engines:</strong> Choose between <em>Classic RTSS</em> (compact retro gamer style), <em>Liquid Glass</em> (frosted modern macOS pill), or <em>Sparkline Graph</em> (rolling 60s activity graphs).</li>
-            <li><strong>Theme Presets:</strong> Choose from 14 curated palettes including Cyberpunk 2077, Tokyo Night, Monokai Pro, OLED Pure Black, Dracula, and Apple Silicon Minimal.</li>
-            <li><strong>Menu Bar Customization:</strong> Choose from 5 distinct Menu Bar representations: Custom Gauge, Dynamic Speedometer, Gauge + CPU %, Gauge + CPU & RAM, or Dual Activity Bars.</li>
+          <p>Click the StatHover icon in the menu bar to open the panel. Right-click it for the short menu, where you can show, hide, move or lock the overlay, open Settings and quit.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+          <span>What is free and what comes with Pro?</span>
+          <span class="faq-icon">▼</span>
+        </summary>
+        <div class="faq-answer">
+          <p><strong>Free:</strong> the Classic overlay with GPU, CPU, memory, network and battery, any position, adjustable size, the menu bar icon with CPU use, and the panel with CPU, GPU, memory and battery.</p>
+          <p style="margin-top: 8px;"><strong>StatHover Pro:</strong></p>
+          <ul style="margin-left: 20px;">
+            <li>Your own layout: change the order of the lines and hide any value</li>
+            <li>The Strip, Card and Graph overlay styles</li>
+            <li>All 14 color themes (Retro Neon is free)</li>
+            <li>Updates every 0.5, 1 or 2 seconds instead of every 5</li>
+            <li>Heat level, network, disk space and open apps in the panel</li>
+            <li>Live menu bar icons</li>
+            <li>Launch at login</li>
           </ul>
         </div>
       </details>
 
-      <!-- Question 3 -->
       <details class="faq-item">
         <summary class="faq-question">
-          <span>Which Mac models and macOS versions are supported?</span>
+          <span>How does the Pro purchase work, and how do I restore it?</span>
           <span class="faq-icon">▼</span>
         </summary>
         <div class="faq-answer">
-          <p>
-            MacBook Stats Overlay is built as a Universal binary for:
-          </p>
-          <ul>
-            <li><strong>Apple Silicon:</strong> Full native support for M1, M1 Pro/Max/Ultra, M2 series, M3 series, and M4 series chips (including distinct P-Core vs E-Core telemetry and unified GPU memory allocation).</li>
-            <li><strong>Intel Macs:</strong> Supports Intel Core i5/i7/i9 Macs running macOS 13.0 Ventura or higher.</li>
-            <li><strong>macOS Compatibility:</strong> macOS 13.0 (Ventura), macOS 14.0 (Sonoma), and macOS 15.0 (Sequoia) or newer.</li>
-          </ul>
+          <p>StatHover Pro is a one-time purchase, not a subscription. It costs $2.99 in the U.S.; the app shows the price for your country before you buy.</p>
+          <p style="margin-top: 8px;">On another Mac, or after installing again, sign in to the App Store with the same Apple Account, then open <strong>Settings &gt; General</strong> and press <strong>Restore purchase</strong>.</p>
         </div>
       </details>
 
-      <!-- Question 4 -->
       <details class="faq-item">
         <summary class="faq-question">
-          <span>Does the app cause battery drain or high CPU usage?</span>
+          <span>Which Macs work with StatHover?</span>
           <span class="faq-icon">▼</span>
         </summary>
         <div class="faq-answer">
-          <p>
-            <strong>No.</strong> MacBook Stats Overlay is written in pure native Swift and Metal with zero Electron or webview overhead.
-          </p>
-          <ul>
-            <li>Typical CPU usage is under <strong>0.8%</strong> on a single efficiency core.</li>
-            <li>Memory footprint is lightweight (~18 MB to 35 MB RAM).</li>
-            <li>Zero GPU rendering load when unchanged, drawing at 60 FPS only during active HUD animations.</li>
-            <li>Battery telemetry reads real-time instantaneous discharge wattage (<span class="code-inline">InstantAmperage</span> × <span class="code-inline">Voltage</span>) directly from the AppleSmartBattery controller so you can monitor your Mac's battery health accurately.</li>
-          </ul>
+          <p>Any Mac with macOS 13 or later, with Apple silicon or an Intel processor. A Mac without a battery does not show the battery line.</p>
         </div>
       </details>
 
-      <!-- Question 5 -->
       <details class="faq-item">
         <summary class="faq-question">
-          <span>How does the Lifetime Pro unlock work?</span>
+          <span>Why does CPU show a word like COOL and not degrees?</span>
           <span class="faq-icon">▼</span>
         </summary>
         <div class="faq-answer">
-          <p>
-            MacBook Stats Overlay is free to use forever for essential hardware monitoring. If you'd like to support development and unlock advanced features:
-          </p>
-          <ul>
-            <li>You can purchase the <strong>Lifetime Pro Unlock ($2.99 USD)</strong> directly inside the app.</li>
-            <li>It is a <strong>one-time non-consumable purchase</strong> (NOT a subscription).</li>
-            <li>You can restore your purchase anytime on any new or secondary Mac signed into your Apple ID by clicking "Restore Purchases" in Settings.</li>
-          </ul>
+          <p>macOS does not give App Store apps the temperature in degrees. StatHover shows the heat level macOS reports instead: Cool, Warm, Hot or Critical.</p>
         </div>
       </details>
 
-      <!-- Question 6 -->
       <details class="faq-item">
         <summary class="faq-question">
-          <span>Why does the overlay show on top of full-screen games?</span>
+          <span>I cannot see the overlay in my game</span>
           <span class="faq-icon">▼</span>
         </summary>
         <div class="faq-answer">
-          <p>
-            The HUD overlay window is configured at the macOS floating screen saver / status level (<span class="code-inline">NSWindow.Level.floating</span>) with click-through enabled. 
-            For games running in borderless windowed or full-screen windowed mode, the overlay will remain cleanly visible above game visuals.
-          </p>
+          <p>Some games take over the whole display and cover every other window. Try running the game in a window or in borderless mode. Also check that the overlay is on: right-click the menu bar icon and choose <strong>Show overlay</strong>.</p>
         </div>
       </details>
     </section>
 
     <!-- Support Contact Box -->
     <section class="card" style="margin-top: 40px; text-align: center; border-color: var(--border-highlight);">
-      <h3 style="font-size: 1.5rem; margin-bottom: 10px;">Need Direct Assistance?</h3>
+      <h3 style="font-size: 1.5rem; margin-bottom: 10px;">Need more help?</h3>
       <p style="color: var(--text-secondary); max-width: 560px; margin: 0 auto 24px;">
-        Have a bug to report, a feature suggestion, or an App Store review inquiry? Our developer responds directly within 24 hours.
+        Found a bug or have an idea? Our developer responds directly within 24 hours.
       </p>
       <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-        <a href="mailto:nhatlem428@gmail.com?subject=MacBook%20Stats%20Overlay%20Support%20Request" class="btn btn-primary">
+        <a href="mailto:nhatlem428@gmail.com?subject=StatHover%20support" class="btn btn-primary">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
             <polyline points="22,6 12,13 2,6"></polyline>
@@ -219,7 +200,7 @@
         <li><a href="support.html">Support & FAQ</a></li>
         <li><a href="mailto:nhatlem428@gmail.com">Contact Support</a></li>
       </ul>
-      <p>© 2026 MacBook Stats Overlay. All rights reserved.</p>
+      <p>© 2026 StatHover. All rights reserved.</p>
     </div>
   </footer>
 </body>
